@@ -59,7 +59,7 @@ The cache files are not meant to be edited by users. In general I recommend leav
 Recyclarr will manage it for you. However, sometimes a bug may cause an issue where deleting the
 cache directory will be a good way to recover.
 
-### Custom Format Identification Behavior
+#### Custom Format Identification Behavior
 
 The cache stores and remembers the last known valid name for a custom format. If a custom format
 gets renamed in the Trash Guide, you don't need to immediately rename it in your YAML config. Trash
